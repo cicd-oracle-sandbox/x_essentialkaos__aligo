@@ -1,0 +1,4 @@
+upstream: https://github.com/essentialkaos/aligo
+commit: a7f15cc122e50eabdb011e14721414978fd116e7
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
